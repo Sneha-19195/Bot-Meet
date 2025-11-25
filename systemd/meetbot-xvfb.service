@@ -1,0 +1,13 @@
+[Unit]
+Description=Virtual Display + Audio stack for MeetBot
+After=network.target
+
+[Service]
+Type=simple
+Environment=DISPLAY=:1
+ExecStart=/bin/bash -lc 'Xvfb :1 -screen 0 1280x800x24 & sleep 1; pipewire & wireplumber & sleep 1; tail -f /dev/null'
+Restart=always
+User=ubuntu
+
+[Install]
+WantedBy=multi-user.target

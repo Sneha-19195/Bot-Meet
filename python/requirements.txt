@@ -1,0 +1,4 @@
+faster-whisper==1.0.3
+numpy==1.26.4
+nltk==3.9.1
+pydub==0.25.1

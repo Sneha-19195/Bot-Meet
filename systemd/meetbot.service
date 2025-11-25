@@ -1,0 +1,14 @@
+[Unit]
+Description=Meet Minutes Bot (Node + Playwright)
+After=network.target meetbot-xvfb.service
+
+[Service]
+Type=simple
+WorkingDirectory=/home/ubuntu/meetbot_v5_aws
+Environment=DISPLAY=:1
+ExecStart=/usr/bin/npm start
+Restart=always
+User=ubuntu
+
+[Install]
+WantedBy=multi-user.target

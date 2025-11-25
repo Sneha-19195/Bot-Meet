@@ -1,0 +1,9 @@
+node_modules/
+*.wav
+*.mp4
+*.mkv
+*.mp3
+*.mov
+*.zip
+*.log
+.DS_Store
